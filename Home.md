@@ -1,8 +1,13 @@
 Welcome to the umbrellaplug.github.io wiki!
 
+# Umbrella - A Video Plugin for Kodi
+
+Welcome to the umbrellaplug.github.io wiki!
+
 Please let me know if you have any questions or issues. 
 Currently for Kodi 19 and working for Nexus Alphas (with lots of warnings).
-Clone of Venom
+
+~~Clone~~ Fork of Venom
 
 ## Installation Instructions:
 From Kodi:
@@ -24,7 +29,7 @@ Select "Install From Repository" then Umbrella Repo then Video Add-ons then Umbr
 
 ## Setup Instructions
 
-From the main menu, navigate to Tools > My Accounts Settings > Add Trakt
+From the main menu, navigate to Tools > Settings > Trakt
 Follow the onscreen instructions and authorize Trakt.
 
 Next add any debrid services you use and follow the on-screen instructions.
@@ -39,7 +44,7 @@ Currently Supported Debrid Providers:
 Feel free to open issues, they are being looked at.
 If opening an issue please verify there is not already an open issue for the same thing.
 **Please** post a log with your issue. The more information the better.
-Please do not respond "well this plugin/addon does this". I will immediately close your issue. You can use you that plugin.
+Please do not respond "well this plugin/addon does this". That is insulting. I will immediately close your issue. You can use you that plugin.
 
 ## Logs
 If you are reporting an issue, logs are going to be requested. Save yourself and me some time.
@@ -49,7 +54,10 @@ Set your settings like this:
 
 Set your debug settings, reproduce the issue, then go to Tools > Logging Tools > Umbrella - Upload log file to pastebin
 Attach the URL to the issue you open.
-If you logs are requested and you do not post them within 48 hours your issue will be closed without being looked at.
+If your logs are requested and you do not post them your issue will be closed without being looked at. I'm unable to resolve issues without knowing the problem and I **need** the logs to identify the issue.
+
+## Test Versions
+Testing is done using a second repo. Test versions are unstable and move quickly. If you would like to test, let me know. Please do not download test versions of the plugin without knowing what is included. Some test builds could include extensive logging that is hard on your system. I would not advise anyone to download a test version without talking to me first.
 
 ## FAQ
 
@@ -65,21 +73,21 @@ If you logs are requested and you do not post them within 48 hours your issue wi
 
 **Q:** Do you take feature requests?
 
-**A:** Of course, open an issue.
+**A:** Of course, open an issue. Use the feature request template.
 
 
 **Q:** How do I contact you?
 
-**A:** Reddit. [u/umbrella_dev](https://www.reddit.com/user/umbrella_dev)
-
+**A:** If you are reading this on GitHub you have found the best way to contact me already. Please open issues or feature requests here. Chat requests, direct messages, discord, reddit posts are not a great way to contact me and I do not always see these things. I will always see a GitHub issue.
 
 
 **Other Kodi Addons**
 
 [Fen](https://github.com/Tikipeter/repository.tikipeter)
 
-[Fen Clone: POV](https://github.com/kodifitzwell/repo)
+[Seren](https://github.com/nixgates/)
 
 [Fen Clone: Ezra](https://github.com/Ezra-Hubbard/)
 
-[Seren](https://github.com/nixgates/)
+
+[Setup Instructions](https://github.com/umbrellaplug/umbrellaplug.github.io/wiki#setup-instructions)
