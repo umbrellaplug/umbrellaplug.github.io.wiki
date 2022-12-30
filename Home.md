@@ -88,6 +88,3 @@ Testing is done using a second repo. Test versions are unstable and move quickly
 [Seren](https://github.com/nixgates/)
 
 [Fen Clone: Ezra](https://github.com/Ezra-Hubbard/)
-
-
-[Setup Instructions](https://github.com/umbrellaplug/umbrellaplug.github.io/wiki#setup-instructions)
